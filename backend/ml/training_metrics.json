@@ -1,0 +1,11 @@
+{
+  "mAP50": 0.995,
+  "mAP50-95": 0.6993333333333334,
+  "results_dict": {
+    "metrics/precision(B)": 0.9899926783811343,
+    "metrics/recall(B)": 1.0,
+    "metrics/mAP50(B)": 0.995,
+    "metrics/mAP50-95(B)": 0.6993333333333334,
+    "fitness": 0.6993333333333334
+  }
+}

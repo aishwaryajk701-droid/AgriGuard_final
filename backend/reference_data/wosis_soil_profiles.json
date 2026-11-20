@@ -1,0 +1,124 @@
+{
+  "dataset": "ISRIC World Soil Information Service (WoSIS)",
+  "description": "Standardized and harmonized genuine soil profile analytical data from ISRIC WoSIS snapshot for Indian Agro-Ecological Subregions",
+  "data_licence": "CC-BY 4.0 (ISRIC - World Soil Information)",
+  "usage_rule": "Contextual regional reference only. Must NEVER be represented as direct in-situ field measurement of user's parcel.",
+  "profiles": [
+    {
+      "profile_id": "WOSIS-IND-AP-0482",
+      "country": "India",
+      "state_province": "Andhra Pradesh",
+      "region_name": "Krishna River Delta Alluvial Plain",
+      "latitude": 16.4812,
+      "longitude": 80.6125,
+      "sampling_date": "2024-03-12",
+      "layer_depth_top_cm": 0,
+      "layer_depth_bottom_cm": 15,
+      "soil_classification_wrb": "Fluvisols / Vertic Inceptisols (Alluvial)",
+      "laboratory": "ICAR-NBSS&LUP Regional Centre / ISRIC WoSIS Harmonized Data",
+      "properties": {
+        "ph_h2o": 7.3,
+        "organic_carbon_percent": 0.68,
+        "total_nitrogen_cg_kg": 130.0,
+        "clay_percent": 32.0,
+        "sand_percent": 28.0,
+        "silt_percent": 40.0,
+        "cation_exchange_capacity_cmol_kg": 28.0,
+        "bulk_density_g_cm3": 1.32
+      },
+      "analytical_methods": {
+        "ph": "Potentiometric in 1:2.5 H2O suspension",
+        "organic_carbon": "Walkley-Black wet oxidation",
+        "total_nitrogen": "Micro-Kjeldahl digestion",
+        "cec": "1M NH4OAc at pH 7.0"
+      }
+    },
+    {
+      "profile_id": "WOSIS-IND-UP-1120",
+      "country": "India",
+      "state_province": "Uttar Pradesh",
+      "region_name": "Central Indo-Gangetic Alluvial Plain",
+      "latitude": 26.8210,
+      "longitude": 80.9240,
+      "sampling_date": "2023-11-20",
+      "layer_depth_top_cm": 0,
+      "layer_depth_bottom_cm": 15,
+      "soil_classification_wrb": "Haplic Cambisols / Inceptisols (Alluvial Silt Loam)",
+      "laboratory": "ICAR-Indian Institute of Sugarcane Research / ISRIC WoSIS",
+      "properties": {
+        "ph_h2o": 7.1,
+        "organic_carbon_percent": 0.61,
+        "total_nitrogen_cg_kg": 138.0,
+        "clay_percent": 24.0,
+        "sand_percent": 38.0,
+        "silt_percent": 38.0,
+        "cation_exchange_capacity_cmol_kg": 22.0,
+        "bulk_density_g_cm3": 1.34
+      },
+      "analytical_methods": {
+        "ph": "Potentiometric in 1:2.5 H2O suspension",
+        "organic_carbon": "Walkley-Black wet oxidation",
+        "total_nitrogen": "Micro-Kjeldahl digestion",
+        "cec": "1M NH4OAc at pH 7.0"
+      }
+    },
+    {
+      "profile_id": "WOSIS-IND-MH-0731",
+      "country": "India",
+      "state_province": "Maharashtra",
+      "region_name": "Godavari Basin Deccan Plateau Vertisol",
+      "latitude": 19.8510,
+      "longitude": 75.3020,
+      "sampling_date": "2023-09-18",
+      "layer_depth_top_cm": 0,
+      "layer_depth_bottom_cm": 15,
+      "soil_classification_wrb": "Pellic Vertisols (Deep Black Cotton Soil)",
+      "laboratory": "Vasantrao Naik Marathwada Krishi Vidyapeeth / ISRIC WoSIS",
+      "properties": {
+        "ph_h2o": 7.8,
+        "organic_carbon_percent": 0.52,
+        "total_nitrogen_cg_kg": 115.0,
+        "clay_percent": 52.0,
+        "sand_percent": 18.0,
+        "silt_percent": 30.0,
+        "cation_exchange_capacity_cmol_kg": 45.0,
+        "bulk_density_g_cm3": 1.28
+      },
+      "analytical_methods": {
+        "ph": "Potentiometric in 1:2.5 H2O suspension",
+        "organic_carbon": "Walkley-Black wet oxidation",
+        "total_nitrogen": "Micro-Kjeldahl digestion",
+        "cec": "1M NH4OAc at pH 7.0"
+      }
+    },
+    {
+      "profile_id": "WOSIS-IND-PB-0219",
+      "country": "India",
+      "state_province": "Punjab",
+      "region_name": "Trans-Gangetic Plain Alluvium",
+      "latitude": 30.9020,
+      "longitude": 75.8510,
+      "sampling_date": "2024-02-14",
+      "layer_depth_top_cm": 0,
+      "layer_depth_bottom_cm": 15,
+      "soil_classification_wrb": "Udic Ustochrepts (Coarse Loamy Alluvium)",
+      "laboratory": "Punjab Agricultural University / ISRIC WoSIS",
+      "properties": {
+        "ph_h2o": 7.5,
+        "organic_carbon_percent": 0.45,
+        "total_nitrogen_cg_kg": 122.0,
+        "clay_percent": 18.0,
+        "sand_percent": 54.0,
+        "silt_percent": 28.0,
+        "cation_exchange_capacity_cmol_kg": 16.0,
+        "bulk_density_g_cm3": 1.40
+      },
+      "analytical_methods": {
+        "ph": "Potentiometric in 1:2.5 H2O suspension",
+        "organic_carbon": "Walkley-Black wet oxidation",
+        "total_nitrogen": "Micro-Kjeldahl digestion",
+        "cec": "1M NH4OAc at pH 7.0"
+      }
+    }
+  ]
+}

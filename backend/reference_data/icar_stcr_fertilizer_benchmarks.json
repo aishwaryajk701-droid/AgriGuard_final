@@ -1,0 +1,204 @@
+{
+  "benchmark_title": "ICAR Soil Test Crop Response (STCR) Fertilizer Recommendations",
+  "source_authorities": [
+    "ICAR All India Coordinated Research Project on STCR (AICRP-STCR)",
+    "ANGRAU Crop Production Guide (Acharya N.G. Ranga Agricultural University)",
+    "Government of India Soil Health Card Fertilizer Formulation Standards"
+  ],
+  "fertilizer_nutrient_content": {
+    "neem_coated_urea": { "N_percent": 46.0, "P2O5_percent": 0.0, "K2O_percent": 0.0 },
+    "di_ammonium_phosphate_dap": { "N_percent": 18.0, "P2O5_percent": 46.0, "K2O_percent": 0.0 },
+    "muriate_of_potash_mop": { "N_percent": 0.0, "P2O5_percent": 0.0, "K2O_percent": 60.0 },
+    "single_super_phosphate_ssp": { "N_percent": 0.0, "P2O5_percent": 16.0, "K2O_percent": 0.0, "S_percent": 11.0 },
+    "zinc_sulfate_heptahydrate": { "Zn_percent": 21.0, "S_percent": 10.0 }
+  },
+  "soil_nutrient_rating_classes": {
+    "available_nitrogen_kg_ha": { "low": "<280", "medium": "280-560", "high": ">560", "dose_adjustment": { "low": "+25%", "medium": "0%", "high": "-25%" } },
+    "available_phosphorus_p2o5_kg_ha": { "low": "<23", "medium": "23-56", "high": ">56", "dose_adjustment": { "low": "+25%", "medium": "0%", "high": "-25%" } },
+    "available_potassium_k2o_kg_ha": { "low": "<145", "medium": "145-336", "high": ">336", "dose_adjustment": { "low": "+25%", "medium": "0%", "high": "-25%" } }
+  },
+  "crop_benchmarks": [
+    {
+      "crop_name": "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+      "base_recommended_dose_kg_ha": { "N": 120.0, "P2O5": 60.0, "K2O": 40.0 },
+      "test_case_shc_krishna": {
+        "sample_id": "SHC-AP-KRISHNA-2025-01",
+        "soil_test_values": { "N_avail": 215.0, "P_avail": 22.4, "K_avail": 280.0, "Zn_avail": 0.72 },
+        "nutrient_rating": { "N": "Low (+25%)", "P": "Low (+25%)", "K": "Medium (0%)", "Zn": "Deficient (<0.8 mg/kg)" },
+        "adjusted_requirement_kg_ha": { "N": 150.0, "P2O5": 75.0, "K2O": 40.0 },
+        "fertilizer_prescription_kg_ha": {
+          "dap_kg_ha": 163.0,
+          "n_from_dap_kg_ha": 29.3,
+          "remaining_n_kg_ha": 120.7,
+          "urea_kg_ha": 262.4,
+          "mop_kg_ha": 66.7,
+          "zinc_sulfate_kg_ha": 25.0
+        },
+        "split_schedule": {
+          "basal_at_transplanting": "All DAP (163 kg/ha) + All MOP (67 kg/ha) + Zinc Sulfate (25 kg/ha) + 1/3 Urea (87.5 kg/ha)",
+          "first_top_dress_tillering": "1/3 Urea (87.5 kg/ha) at 21 days after transplanting",
+          "second_top_dress_panicle": "1/3 Urea (87.4 kg/ha) at panicle initiation"
+        }
+      }
+    },
+    {
+      "crop_name": "Black Gram / Urad (Residual Moisture Pulses)",
+      "base_recommended_dose_kg_ha": { "N": 20.0, "P2O5": 40.0, "K2O": 20.0 },
+      "test_case_shc_krishna": {
+        "sample_id": "SHC-AP-KRISHNA-2025-01",
+        "soil_test_values": { "N_avail": 215.0, "P_avail": 22.4, "K_avail": 280.0, "Zn_avail": 0.72 },
+        "nutrient_rating": { "N": "Low (+25%)", "P": "Low (+25%)", "K": "Medium (0%)", "Zn": "Deficient (<0.8 mg/kg)" },
+        "adjusted_requirement_kg_ha": { "N": 25.0, "P2O5": 50.0, "K2O": 20.0 },
+        "fertilizer_prescription_kg_ha": {
+          "dap_kg_ha": 108.7,
+          "n_from_dap_kg_ha": 19.6,
+          "remaining_n_kg_ha": 5.4,
+          "urea_kg_ha": 11.7,
+          "mop_kg_ha": 33.3,
+          "zinc_sulfate_kg_ha": 25.0,
+          "rhizobium_seed_treatment": "250g / 10kg seed"
+        },
+        "split_schedule": {
+          "basal_at_sowing": "All DAP (109 kg/ha) + All MOP (33 kg/ha) + Zinc Sulfate (25 kg/ha) + Urea (12 kg/ha) placed in seed furrow"
+        }
+      }
+    },
+    {
+      "crop_name": "Maize / Corn (Short-duration hybrid)",
+      "base_recommended_dose_kg_ha": { "N": 120.0, "P2O5": 60.0, "K2O": 50.0 },
+      "test_case_shc_up": {
+        "sample_id": "SHC-UP-LUCKNOW-2025-02",
+        "soil_test_values": { "N_avail": 240.0, "P_avail": 18.5, "K_avail": 210.0 },
+        "nutrient_rating": { "N": "Low (+25%)", "P": "Low (+25%)", "K": "Medium (0%)" },
+        "adjusted_requirement_kg_ha": { "N": 150.0, "P2O5": 75.0, "K2O": 50.0 },
+        "fertilizer_prescription_kg_ha": {
+          "dap_kg_ha": 163.0,
+          "n_from_dap_kg_ha": 29.3,
+          "remaining_n_kg_ha": 120.7,
+          "urea_kg_ha": 262.4,
+          "mop_kg_ha": 83.3,
+          "zinc_sulfate_kg_ha": 25.0
+        },
+        "split_schedule": {
+          "basal_at_sowing": "All DAP (163 kg/ha) + All MOP (83 kg/ha) + Zinc Sulfate (25 kg/ha) + 1/3 Urea (88 kg/ha)",
+          "first_top_dress_knee_high": "1/3 Urea (87 kg/ha) at knee-high stage (30 DAS)",
+          "second_top_dress_tasseling": "1/3 Urea (87 kg/ha) at tasseling stage (55 DAS)"
+        }
+      }
+    }
+  ],
+  "targeted_yield_benchmarks": [
+    {
+      "benchmark_id": "STCR-TY-01-RAIGARH-RICE",
+      "crop_name": "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+      "region": "Chhattisgarh (Raigarh Inceptisols)",
+      "published_source": "ICAR AICRP-STCR Rice Study for Inceptisols of Raigarh, Chhattisgarh (Mishra et al., Annals of Agricultural Research)",
+      "url": "https://epubs.icar.org.in/index.php/AAR/article/view/91281",
+      "target_yield_q_ha": 45.0,
+      "valid_yield_range_q_ha": [30.0, 60.0],
+      "soil_test_values_kg_ha": { "SN": 215.0, "SP": 22.4, "SK": 280.0 },
+      "equations": {
+        "FN": "4.39 * T - 0.52 * SN",
+        "FP2O5": "2.22 * T - 0.63 * SP",
+        "FK2O": "2.44 * T - 0.16 * SK"
+      },
+      "expected_nutrient_doses_kg_ha": {
+        "FN": 85.8,
+        "FP2O5": 85.8,
+        "FK2O": 65.0
+      },
+      "expected_commercial_fertilizers_kg_ha": {
+        "dap_kg_ha": 186.5,
+        "n_from_dap_kg_ha": 33.6,
+        "remaining_n_kg_ha": 52.2,
+        "urea_kg_ha": 113.5,
+        "mop_kg_ha": 108.3,
+        "zinc_sulfate_kg_ha": 25.0
+      }
+    },
+    {
+      "benchmark_id": "STCR-TY-02-UASB-RAGI",
+      "crop_name": "Finger Millet / Ragi",
+      "region": "Karnataka (Eastern Dry Zone Alfisols)",
+      "published_source": "University of Agricultural Sciences Bengaluru AICRP-STCR Programme (GKVK)",
+      "url": "https://www.uasbangalore.edu.in/en/aicrp_stcr_gkvk/",
+      "target_yield_q_ha": 35.0,
+      "valid_yield_range_q_ha": [25.0, 45.0],
+      "soil_test_values_kg_ha": { "SN": 240.0, "SP": 18.5, "SK": 210.0 },
+      "equations": {
+        "FN": "6.94 * T - 0.49 * SN",
+        "FP2O5": "4.60 * T - 0.77 * SP",
+        "FK2O": "5.27 * T - 0.38 * SK"
+      },
+      "expected_nutrient_doses_kg_ha": {
+        "FN": 125.3,
+        "FP2O5": 146.8,
+        "FK2O": 104.7
+      },
+      "expected_commercial_fertilizers_kg_ha": {
+        "dap_kg_ha": 319.1,
+        "n_from_dap_kg_ha": 57.4,
+        "remaining_n_kg_ha": 67.9,
+        "urea_kg_ha": 147.6,
+        "mop_kg_ha": 174.5,
+        "zinc_sulfate_kg_ha": 25.0
+      }
+    },
+    {
+      "benchmark_id": "STCR-TY-03-UASB-MAIZE",
+      "crop_name": "Maize / Corn (Short-duration hybrid)",
+      "region": "Karnataka (Eastern Dry Zone Alfisols)",
+      "published_source": "University of Agricultural Sciences Bengaluru AICRP-STCR Programme (GKVK)",
+      "url": "https://www.uasbangalore.edu.in/en/aicrp_stcr_gkvk/",
+      "target_yield_q_ha": 55.0,
+      "valid_yield_range_q_ha": [40.0, 75.0],
+      "soil_test_values_kg_ha": { "SN": 240.0, "SP": 18.5, "SK": 210.0 },
+      "equations": {
+        "FN": "4.12 * T - 0.41 * SN",
+        "FP2O5": "2.50 * T - 0.60 * SP",
+        "FK2O": "3.40 * T - 0.25 * SK"
+      },
+      "expected_nutrient_doses_kg_ha": {
+        "FN": 128.2,
+        "FP2O5": 126.4,
+        "FK2O": 134.5
+      },
+      "expected_commercial_fertilizers_kg_ha": {
+        "dap_kg_ha": 274.8,
+        "n_from_dap_kg_ha": 49.5,
+        "remaining_n_kg_ha": 78.7,
+        "urea_kg_ha": 171.1,
+        "mop_kg_ha": 224.2,
+        "zinc_sulfate_kg_ha": 25.0
+      }
+    },
+    {
+      "benchmark_id": "STCR-TY-04-ANGRAU-RICE",
+      "crop_name": "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+      "region": "Andhra Pradesh (Bapatla Krishna Delta Alluvium)",
+      "published_source": "ANGRAU AICRP-STCR Centre Bapatla / Krishna Alluvial Soils",
+      "url": "https://www.iiss.res.in/aicrps.php",
+      "target_yield_q_ha": 50.0,
+      "valid_yield_range_q_ha": [40.0, 65.0],
+      "soil_test_values_kg_ha": { "SN": 215.0, "SP": 22.4, "SK": 280.0 },
+      "equations": {
+        "FN": "3.92 * T - 0.45 * SN",
+        "FP2O5": "2.10 * T - 0.55 * SP",
+        "FK2O": "2.15 * T - 0.20 * SK"
+      },
+      "expected_nutrient_doses_kg_ha": {
+        "FN": 99.2,
+        "FP2O5": 92.7,
+        "FK2O": 51.5
+      },
+      "expected_commercial_fertilizers_kg_ha": {
+        "dap_kg_ha": 201.5,
+        "n_from_dap_kg_ha": 36.3,
+        "remaining_n_kg_ha": 62.9,
+        "urea_kg_ha": 136.7,
+        "mop_kg_ha": 85.8,
+        "zinc_sulfate_kg_ha": 25.0
+      }
+    }
+  ]
+}

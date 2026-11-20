@@ -1,0 +1,269 @@
+{
+  "benchmark_title": "AgriGuard V6 - FAO GAEZ & ICAR Crop Recommendation Ground Truth Evaluation Set",
+  "version": "1.0",
+  "methodology": "Based on FAO Global Agro-Ecological Zones (GAEZ v4) suitability criteria, ICAR Package of Practices, and State Agricultural Universities (ANGRAU, IARI, PAU)",
+  "cases": [
+    {
+      "case_id": "ICAR-EVAL-01-KRISHNA-FLOOD",
+      "region": "Krishna Delta Lowlands, Andhra Pradesh",
+      "latitude": 16.5062,
+      "longitude": 80.6480,
+      "season": "Rabi / Post-Monsoon",
+      "environmental_inputs": {
+        "soil_moisture": 42.0,
+        "soil_ph": 7.3,
+        "available_nitrogen": 215.0,
+        "total_nitrogen_cg_kg": 130.0,
+        "ec_salinity": 0.65,
+        "flood_pct": 55.0,
+        "soil_condition": "Flooded / Saturated Mud"
+      },
+      "reference_authority": "ANGRAU & ICAR-NRRI Cuttack",
+      "ground_truth_suitable": [
+        "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+        "Sesbania / Dhaincha (Green Manure Restorative Crop)"
+      ],
+      "ground_truth_unsuitable": [
+        "Maize / Corn (Short-duration hybrid)",
+        "Groundnut / Peanut",
+        "Green Gram / Moong (Short Duration Catch Crop)",
+        "Soybean"
+      ],
+      "agronomic_rationale": "High standing saturation (>40% moisture, 55% flood) induces immediate root hypoxia and stem rot in non-aerenchymous crops (maize, groundnut, moong). Swarna-Sub1 possesses SUB1A gene allowing survival under 14 days full submergence."
+    },
+    {
+      "case_id": "ICAR-EVAL-02-KRISHNA-DRAINED",
+      "region": "Krishna Delta Alluvial Lowlands (Drained Post-Flood)",
+      "latitude": 16.5062,
+      "longitude": 80.6480,
+      "season": "Rabi (Winter Sowing)",
+      "environmental_inputs": {
+        "soil_moisture": 24.0,
+        "soil_ph": 7.4,
+        "available_nitrogen": 215.0,
+        "total_nitrogen_cg_kg": 130.0,
+        "ec_salinity": 0.62,
+        "flood_pct": 0.0,
+        "soil_condition": "Optimal / Moist Alluvium"
+      },
+      "reference_authority": "ANGRAU Acharya N.G. Ranga Agricultural University",
+      "ground_truth_suitable": [
+        "Black Gram / Urad (Residual Moisture Pulses)",
+        "Green Gram / Moong (Short Duration Catch Crop)",
+        "Maize / Corn (Short-duration hybrid)"
+      ],
+      "ground_truth_unsuitable": [
+        "Groundnut / Peanut"
+      ],
+      "agronomic_rationale": "Residual moisture (24%) in silt-replenished alluvium is classic 'rice-fallow pulse' niche (Urad/Moong) in coastal AP. Groundnut is avoided in heavy alluvial clay due to pod pegging impedance."
+    },
+    {
+      "case_id": "ICAR-EVAL-03-COASTAL-SALINE",
+      "region": "Coastal Krishna-Godavari Delta Saline Inundation",
+      "latitude": 16.1500,
+      "longitude": 81.1200,
+      "season": "Post-Cyclone Autumn",
+      "environmental_inputs": {
+        "soil_moisture": 32.0,
+        "soil_ph": 7.9,
+        "available_nitrogen": 180.0,
+        "total_nitrogen_cg_kg": 110.0,
+        "ec_salinity": 3.8,
+        "flood_pct": 12.0,
+        "soil_condition": "Saline Soil Crust"
+      },
+      "reference_authority": "ICAR-Central Soil Salinity Research Institute (CSSRI)",
+      "ground_truth_suitable": [
+        "Sesbania / Dhaincha (Green Manure Restorative Crop)",
+        "Mustard / Rapeseed (Oilseed)"
+      ],
+      "ground_truth_unsuitable": [
+        "Green Gram / Moong (Short Duration Catch Crop)",
+        "Black Gram / Urad (Residual Moisture Pulses)",
+        "Maize / Corn (Short-duration hybrid)"
+      ],
+      "agronomic_rationale": "Salinity (3.8 dS/m) exceeds pulse salinity threshold (1.5 dS/m), inducing severe osmotic plasmolysis. Sesbania tolerates up to 4.5 dS/m and fixes nitrogen while reclaiming sodicity."
+    },
+    {
+      "case_id": "ICAR-EVAL-04-UP-ALLUVIAL-WHEAT",
+      "region": "Indo-Gangetic Central Alluvial Plain (Lucknow/Kanpur)",
+      "latitude": 26.8467,
+      "longitude": 80.9462,
+      "season": "Rabi (November Sowing)",
+      "environmental_inputs": {
+        "soil_moisture": 22.0,
+        "soil_ph": 7.2,
+        "available_nitrogen": 240.0,
+        "total_nitrogen_cg_kg": 138.0,
+        "ec_salinity": 0.42,
+        "flood_pct": 0.0,
+        "soil_condition": "Friable Silt Loam"
+      },
+      "reference_authority": "ICAR-Indian Agricultural Research Institute (IARI) & CSAUAT",
+      "ground_truth_suitable": [
+        "Mustard / Rapeseed (Oilseed)",
+        "Black Gram / Urad (Residual Moisture Pulses)",
+        "Maize / Corn (Short-duration hybrid)"
+      ],
+      "ground_truth_unsuitable": [],
+      "agronomic_rationale": "Neutral pH (7.2) and friable silt loam with 22% moisture provides optimal agronomic matrix for standard Rabi oilseeds and winter catch crops."
+    },
+    {
+      "case_id": "ICAR-EVAL-05-MISSING-TELEMETRY",
+      "region": "Unsurveyed / Offline Location",
+      "latitude": 15.0000,
+      "longitude": 77.0000,
+      "season": "Unspecified",
+      "environmental_inputs": {
+        "soil_moisture": null,
+        "soil_ph": null,
+        "available_nitrogen": null,
+        "total_nitrogen_cg_kg": null,
+        "ec_salinity": null,
+        "flood_pct": null,
+        "soil_condition": "Data Unavailable",
+        "satellite_status": "FAILED"
+      },
+      "reference_authority": "AgriGuard Scientific Integrity Standard",
+      "ground_truth_suitable": [],
+      "ground_truth_unsuitable": [],
+      "expected_behavior": "INSUFFICIENT_DATA",
+      "agronomic_rationale": "When all soil and satellite telemetry is missing, the system must strictly refuse to fabricate crop suitability scores."
+    },
+    {
+      "case_id": "ICAR-EVAL-06-KARNATAKA-ALFISOL",
+      "region": "Eastern Dry Zone, Karnataka (UAS Bengaluru GKVK domain)",
+      "latitude": 13.0827,
+      "longitude": 77.5877,
+      "season": "Kharif",
+      "environmental_inputs": {
+        "soil_moisture": 22.0,
+        "soil_ph": 6.5,
+        "available_nitrogen": 240.0,
+        "total_nitrogen_cg_kg": 115.0,
+        "ec_salinity": 0.35,
+        "flood_pct": 0.0,
+        "soil_condition": "Red Sandy Loam Alfisol",
+        "clay_percent": 18.0
+      },
+      "reference_authority": "University of Agricultural Sciences (UAS) Bengaluru & ICAR-CRIDA",
+      "ground_truth_suitable": [
+        "Finger Millet / Ragi",
+        "Maize / Corn (Short-duration hybrid)",
+        "Groundnut / Peanut",
+        "Green Gram / Moong (Short Duration Catch Crop)"
+      ],
+      "ground_truth_unsuitable": [
+        "Mustard / Rapeseed (Oilseed)"
+      ],
+      "agronomic_rationale": "Slightly acidic red sandy loam (clay 18%, moisture 22%) provides prime conditions for Karnataka dryland staples (Finger Millet/Ragi) and friable soil for Groundnut pegging. Mustard is unsuitable due to hot monsoon Kharif season."
+    },
+    {
+      "case_id": "ICAR-EVAL-07-MAHARASHTRA-VERTISOL",
+      "region": "Marathwada Vertisol Plain, Aurangabad/Chhatrapati Sambhajinagar",
+      "latitude": 19.8762,
+      "longitude": 75.3433,
+      "season": "Kharif",
+      "environmental_inputs": {
+        "soil_moisture": 28.0,
+        "soil_ph": 7.9,
+        "available_nitrogen": 185.0,
+        "total_nitrogen_cg_kg": 112.0,
+        "ec_salinity": 0.48,
+        "flood_pct": 0.0,
+        "soil_condition": "Deep Black Cotton Vertisol",
+        "clay_percent": 48.0
+      },
+      "reference_authority": "VNMKV Parbhani & ICAR-Indian Institute of Soybean Research (IISR)",
+      "ground_truth_suitable": [
+        "Soybean",
+        "Sesbania / Dhaincha (Green Manure Restorative Crop)"
+      ],
+      "ground_truth_unsuitable": [
+        "Groundnut / Peanut",
+        "Mustard / Rapeseed (Oilseed)"
+      ],
+      "agronomic_rationale": "High clay Vertisol (48% clay) exhibits severe swelling/shrinking and high bulk penetration resistance that mechanically blocks Groundnut peg entry. Soybean thrives on high moisture retention of deep black soils."
+    },
+    {
+      "case_id": "ICAR-EVAL-08-KHARIF-MONSOON-PADDY",
+      "region": "Raigarh Basin Inceptisol, Chhattisgarh",
+      "latitude": 21.8974,
+      "longitude": 83.3950,
+      "season": "Kharif (Monsoon Sowing)",
+      "environmental_inputs": {
+        "soil_moisture": 36.0,
+        "soil_ph": 6.8,
+        "available_nitrogen": 220.0,
+        "total_nitrogen_cg_kg": 120.0,
+        "ec_salinity": 0.40,
+        "flood_pct": 5.0,
+        "soil_condition": "Moist Clay Loam Inceptisol",
+        "clay_percent": 32.0
+      },
+      "reference_authority": "Indira Gandhi Krishi Vishwavidyalaya (IGKV) & ICAR AICRP-STCR",
+      "ground_truth_suitable": [
+        "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+        "Sesbania / Dhaincha (Green Manure Restorative Crop)"
+      ],
+      "ground_truth_unsuitable": [
+        "Mustard / Rapeseed (Oilseed)",
+        "Groundnut / Peanut"
+      ],
+      "agronomic_rationale": "High monsoon soil moisture (36%) and clay loam Inceptisol in Raigarh basin is classic Kharif rice agro-ecology. Mustard is strictly winter/Rabi and cannot tolerate hot humid monsoon."
+    },
+    {
+      "case_id": "ICAR-EVAL-09-POST-FLOOD-CATCH-CROP",
+      "region": "North Bihar Floodplain Silt Loam (Post-Recession)",
+      "latitude": 25.6000,
+      "longitude": 85.1000,
+      "season": "Post-Monsoon",
+      "environmental_inputs": {
+        "soil_moisture": 20.0,
+        "soil_ph": 7.1,
+        "available_nitrogen": 210.0,
+        "total_nitrogen_cg_kg": 118.0,
+        "ec_salinity": 0.50,
+        "flood_pct": 0.0,
+        "soil_condition": "Fresh Flood Silt Deposit",
+        "clay_percent": 22.0
+      },
+      "reference_authority": "Dr. Rajendra Prasad Central Agricultural University (RPCAU) Pusa",
+      "ground_truth_suitable": [
+        "Green Gram / Moong (Short Duration Catch Crop)",
+        "Black Gram / Urad (Residual Moisture Pulses)",
+        "Flood-Tolerant Cucurbit Vegetables (Bottle Gourd / Ridge Gourd on Trellises)"
+      ],
+      "ground_truth_unsuitable": [],
+      "agronomic_rationale": "Fresh silt deposits with 20% moisture allow short-duration 60-day pulses (Moong/Urad) and cucurbit vegetables to exploit residual flood moisture before subsequent Rabi sowing."
+    },
+    {
+      "case_id": "ICAR-EVAL-10-ACIDIC-LATERITE-SOIL",
+      "region": "Coastal Karnataka / Konkan Lateritic Coastal Belt",
+      "latitude": 14.8000,
+      "longitude": 74.1300,
+      "season": "Kharif",
+      "environmental_inputs": {
+        "soil_moisture": 26.0,
+        "soil_ph": 5.2,
+        "available_nitrogen": 190.0,
+        "total_nitrogen_cg_kg": 105.0,
+        "ec_salinity": 0.30,
+        "flood_pct": 0.0,
+        "soil_condition": "Acidic Red Laterite",
+        "clay_percent": 24.0
+      },
+      "reference_authority": "ICAR-Central Coastal Agricultural Research Institute (CCARI) Goa",
+      "ground_truth_suitable": [
+        "Submergence-Tolerant Rice / Paddy (e.g. Swarna-Sub1)",
+        "Finger Millet / Ragi",
+        "Sesbania / Dhaincha (Green Manure Restorative Crop)"
+      ],
+      "ground_truth_unsuitable": [
+        "Mustard / Rapeseed (Oilseed)",
+        "Green Gram / Moong (Short Duration Catch Crop)"
+      ],
+      "agronomic_rationale": "Acidic lateritic soil (pH 5.2) induces aluminum/manganese toxicity and phosphorus fixation. Rice and Finger Millet tolerate acidity down to pH 5.0, while sensitive pulses (Moong) and Mustard fail."
+    }
+  ]
+}

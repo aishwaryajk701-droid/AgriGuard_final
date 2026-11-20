@@ -1,0 +1,1 @@
+ndvi = s2_latest.normalizedDifference(["B8", "B4"]).rename('NDVI')
