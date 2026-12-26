@@ -36,3 +36,4 @@ langchain-core>=0.2.0
 chromadb>=0.5.0
 sentence-transformers>=3.0.0
 earthengine-api==1.7.57
+ultralytics==8.4.258
